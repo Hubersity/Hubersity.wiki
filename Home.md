@@ -1,4 +1,4 @@
-### Welcome to the Hubersity Wiki 👋
+# Welcome to the Hubersity Wiki 👋
 
 Hubersity is a modern, community-driven platform designed to help university students share knowledge, ask academic questions, track study progress, and connect across campuses.
 This wiki serves as the central place for documenting the project’s design, architecture, features, and development workflow.
