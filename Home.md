@@ -26,38 +26,24 @@ Our goal is to solve the problem of scattered information by providing a clean, 
 - Modern Settings Page with Multi-Language Support
 - Responsive UI built with React + Tailwind
 
-Tech Stack
-	•	Frontend: React.js, Tailwind CSS, Lucide Icons, i18next
-	•	Backend: FastAPI (Python), SQLAlchemy, Pydantic
-	•	Database: PostgreSQL
-	•	DevOps: Docker, Docker Compose, GitHub
+### Tech Stack
+- Frontend: React.js, Tailwind CSS, Lucide Icons, i18next
+- Backend: FastAPI (Python), SQLAlchemy, Pydantic
+- Database: PostgreSQL
+- DevOps: Docker, Docker Compose, GitHub
 
-System Architecture Overview
+### System Architecture Overview
 
 Hubersity follows a 3-layer structure:
-	1.	Frontend (React SPA) – handles UI, routing, interaction
-	2.	Backend API (FastAPI) – user logic, posts, tags, follows
-	3.	Database (PostgreSQL) – persistent storage for all entities
-
+- Frontend (React SPA) – handles UI, routing, interaction
+- Backend API (FastAPI) – user logic, posts, tags, follows
+- Database (PostgreSQL) – persistent storage for all entities
 All communication uses secure RESTful JSON APIs.
 
-Development Workflow
-	1.	Create a feature branch
-	2.	Implement changes
-	3.	Commit with meaningful messages
-	4.	Open a Pull Request
-	5.	Review → Merge into main
-
+### Development Workflow
+- 1.Create a feature branch
+- 2.Implement changes
+- 3.Commit with meaningful messages
+- 4.Open a Pull Request
+- 5.Review → Merge into main
 This ensures clean, maintainable development for the entire team.
-
-Purpose of This Wiki
-
-This wiki will document:
-	•	System overview
-	•	Architecture & diagrams
-	•	API structure
-	•	Frontend/Backend logic
-	•	Deployment steps
-	•	Sprint details & future roadmap
-
-More pages will be added as the project evolves.
